@@ -4,7 +4,18 @@ This page will feature ideas for improvement regarding the introspection and cha
 
 Related discussion: https://github.com/rev087/ng-inspector/issues/85
 
-## Informative initial view
+## Performance Problem
+
+This problem exists in both ng-inspector and Batarang.
+
+## ng-inspector
+The main issue is that it adds too many watchers. It adds a single deep watch to every scope.
+
+## Batarang
+The main issue is that it has to serialize big objects, creates large GC pauses.
+
+
+# Informative initial view
 
 In ng-inspector, one thing users requested was that models were initially expanded. This made it easy to (at a quick glance) get a high-level view of the shape of the models on a scope.
 
