@@ -23,4 +23,4 @@ However, this has a performance tradeoff. For Batarang, this means sending more 
 
 # Proposed solutions
 
-Instrumentation should send over enough information to populate the screen immediately.
+Instrumentation should send over enough information to populate the screen in whatever state its in.
