@@ -25,6 +25,10 @@ Instrumentation should send over enough information to populate the screen in wh
 
 We can look at scroll position and whether the part of the UI is expanded. Based on this, we can determine which parts of the scope are interesting. ng-hint has a method that's helpful: https://github.com/angular/angular-hint/blob/refactor-all-the-things/src/modules/scopes.js#L24-L48
 
+## Baselines
+
+We should have some apps that we can use as baselines.
+
 ## Implementation in ng-inspector
 The following are sites in the code that are interesting for implementing this strategy in ng-inspector.
 
