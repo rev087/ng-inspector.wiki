@@ -1,5 +1,3 @@
-# Usability/Performance
-
 This page will feature ideas for improvement regarding the introspection and change detection central to the extension functionality.
 
 Related discussion: https://github.com/rev087/ng-inspector/issues/85
@@ -28,5 +26,10 @@ Instrumentation should send over enough information to populate the screen in wh
 We can look at scroll position and whether the part of the UI is expanded. Based on this, we can determine which parts of the scope are interesting. ng-hint has a method that's helpful: https://github.com/angular/angular-hint/blob/refactor-all-the-things/src/modules/scopes.js#L24-L48
 
 ## Implementation in ng-inspector
+The following are sites in the code that are interesting for implementing this strategy in ng-inspector.
 
 This is where instrumentation touches the scope: https://github.com/rev087/ng-inspector/blob/master/src/js/Scope.js#L55
+
+https://github.com/rev087/ng-inspector/blob/master/src/js/InspectorAgent.js#L13
+
+Traverse the scopes here: https://github.com/rev087/ng-inspector/blob/master/src/js/InspectorAgent.js#L80
