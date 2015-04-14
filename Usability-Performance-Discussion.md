@@ -27,7 +27,15 @@ We can look at scroll position and whether the part of the UI is expanded. Based
 
 ## Baselines
 
-We should have some apps that we can use as baselines.
+### Large sites with decent performance
+* http://www.vevo.com/
+* https://www.virginamerica.com/
+
+### Medium-size sites with decent performance
+* http://www.msnbc.com/
+
+### Small sites with poor performance
+* http://plnkr.co/edit/yLAIMZcvBLK9kBqDOzpx?p=preview (Note: Will need to break-out the "preview" iframe to run ng-inspector)
 
 ## Implementation in ng-inspector
 The following are sites in the code that are interesting for implementing this strategy in ng-inspector.
