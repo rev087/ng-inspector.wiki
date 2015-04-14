@@ -24,3 +24,5 @@ However, this has a performance tradeoff. For Batarang, this means sending more 
 # Proposed solutions
 
 Instrumentation should send over enough information to populate the screen in whatever state its in. We can do this by looking at the current viewport to see what things are being viewed.
+
+ng-hint has a method that's helpful: https://github.com/angular/angular-hint/blob/refactor-all-the-things/src/modules/scopes.js#L24-L48
