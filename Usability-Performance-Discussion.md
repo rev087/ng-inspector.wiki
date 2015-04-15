@@ -27,6 +27,12 @@ We can look at scroll position and whether the part of the UI is expanded. Based
 
 ## Baselines
 
+### Deep nested arrays/objects, great performance
+http://ngmap.github.io/
+
+### Very large number of scopes and models, abysmal performance
+http://angular-ui.github.io/ng-grid/
+
 ### Large sites with decent performance
 * http://www.vevo.com/
 * https://www.virginamerica.com/
