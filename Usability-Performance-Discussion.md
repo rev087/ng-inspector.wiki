@@ -32,6 +32,7 @@ http://ngmap.github.io/
 
 ### Very large number of scopes and models, abysmal performance
 http://angular-ui.github.io/ng-grid/
+> I suspect this is in large portion due to the sheer number of DOM elements being handled in the extension UI than the actual instrumentation. @rev087
 
 ### Large sites with decent performance
 * http://www.vevo.com/
