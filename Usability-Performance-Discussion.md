@@ -27,28 +27,27 @@ We can look at scroll position and whether the part of the UI is expanded. Based
 
 ## Baselines
 
-### Deep nested arrays/objects, great performance
-http://ngmap.github.io/
+__Deep nested arrays/objects, great performance__
+- http://ngmap.github.io/
 
-### Very large number of scopes and models, abysmal performance
-http://angular-ui.github.io/ng-grid/
-> I suspect this is in large portion due to the sheer number of DOM elements being handled in the extension UI than the actual instrumentation. @rev087
+__Very large number of scopes and models, abysmal performance__
+- http://angular-ui.github.io/ng-grid/ *
 
-### Large sites with decent performance
-* http://www.vevo.com/
-* https://www.virginamerica.com/
+> __*__ I suspect this is in large portion due to the sheer number of DOM elements being handled in the extension UI rather than the actual instrumentation. @rev087
 
-### Medium-size sites with decent performance
-* http://www.msnbc.com/
+__Large sites with decent performance__
+- http://www.vevo.com/
+- https://www.virginamerica.com/
 
-### Small sites with poor performance
-* http://plnkr.co/edit/yLAIMZcvBLK9kBqDOzpx?p=preview (Note: Will need to break-out the "preview" iframe to run ng-inspector)
+__Medium-size sites with decent performance__
+- http://www.msnbc.com/
+
+__Small sites with poor performance__
+- http://plnkr.co/edit/yLAIMZcvBLK9kBqDOzpx?p=preview (Note: Will need to break-out the "preview" iframe to run ng-inspector)
 
 ## Implementation in ng-inspector
 The following are sites in the code that are interesting for implementing this strategy in ng-inspector.
 
-This is where instrumentation touches the scope: https://github.com/rev087/ng-inspector/blob/master/src/js/Scope.js#L55
-
-https://github.com/rev087/ng-inspector/blob/master/src/js/InspectorAgent.js#L13
-
-Traverse the scopes here: https://github.com/rev087/ng-inspector/blob/master/src/js/InspectorAgent.js#L80
+- Scope watcher is registered here: https://github.com/rev087/ng-inspector/blob/master/src/js/Scope.js#L55
+- DOM Traversal here: https://github.com/rev087/ng-inspector/blob/master/src/js/InspectorAgent.js#L13
+- Scope Traverseal here: https://github.com/rev087/ng-inspector/blob/master/src/js/InspectorAgent.js#L80
