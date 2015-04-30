@@ -40,4 +40,7 @@ Features specific to popular Angular projects:
 ## Implementation
 
 - What browsers do we want to support?
+  * Chrome
+  * Firefox (this should be pretty easy)
+  * Safari (tricky!)
 - Should the extension UI live inside the browser developer tools? (this excludes Safari and IE/Edge?)
