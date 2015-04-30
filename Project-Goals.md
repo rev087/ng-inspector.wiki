@@ -10,6 +10,7 @@ _ng-inspector_, _batarang_, _ng-stats_ and _ng-detector_ are existing extensions
 	- Display the app/directive/controller that created the scope
 - Models
 - Hints regarding best practices
+  - pluggable + configurable defaults
 - Dependency graph
 - Detection of AngularJS apps
 - Performance profiling
