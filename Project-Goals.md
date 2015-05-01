@@ -30,6 +30,7 @@ Additional possible features:
 - List defined modules and their components (services)
 	- List module dependencies
 - Display AngularJS version
+- Place some injectables on `window` (Configurable, as stated in [this issue](https://github.com/angular/angularjs-batarang/issues/117))
 
 Features specific to popular Angular projects:
 
