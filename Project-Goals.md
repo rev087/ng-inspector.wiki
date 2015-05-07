@@ -31,6 +31,7 @@ Additional possible features:
 	- List module dependencies
 - Display AngularJS version
 - Place some injectables on `window` (Configurable, as stated in [this issue](https://github.com/angular/angularjs-batarang/issues/117))
+- ESLint like plugin system
 
 Features specific to popular Angular projects:
 
