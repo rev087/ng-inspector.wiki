@@ -38,6 +38,7 @@ Features specific to popular Angular projects:
 	- List defined routes
 	- Highlight router containers
 	- Indicate currently matched route
+        - Insight into redirects
 
 ## Implementation
 
