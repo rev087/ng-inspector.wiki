@@ -48,3 +48,4 @@ Features specific to popular Angular projects:
   * Firefox (this should be pretty easy)
   * Safari (tricky!)
 - Should the extension UI live inside the browser developer tools? (this excludes Safari and IE/Edge?)
+- Use ng-hint (to be renamed) as the introspection backend, [design document](https://docs.google.com/document/d/1Gsl50pk0mnvXSMtYfCE4JBFj4vgT27yRK794ILlYgkg/edit)
